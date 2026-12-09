@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <defs>
+    <linearGradient id="astraBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2c2c"/>
+      <stop offset="55%" stop-color="#181818"/>
+      <stop offset="100%" stop-color="#101010"/>
+    </linearGradient>
+    <linearGradient id="astraBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#525252"/>
+      <stop offset="100%" stop-color="#2b2b2b"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="28" fill="url(#astraBg)" stroke="url(#astraBorder)" stroke-width="2.5"/>
+  <g transform="translate(16, 16) scale(2.2)">
+    <path d="M20 3.5 35 12v16L20 36.5 5 28V12L20 3.5Z" fill="none" stroke="#f4f4f4" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m12 25 8-13 8 13h-5l-3-5-3 5h-5Z" fill="#f4f4f4"/>
+  </g>
+</svg>

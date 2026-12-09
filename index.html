@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141415" />
+    <meta name="description" content="Astra Roblox — десктопный клиент для запуска Roblox Player, редактора скина, каталога, друзей и статистики." />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="alternate icon" type="image/png" href="./icon.png" />
+    <title>Astra Roblox</title>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        background: #141415;
+        color: #ededed;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .initial-boot-loader {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #141415;
+      }
+      .initial-boot-mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        border: 1px solid rgba(237, 237, 237, 0.08);
+        background: #19191b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ededed;
+      }
+      .initial-boot-title {
+        margin-top: 16px;
+        font-size: 16px;
+        font-weight: 500;
+        letter-spacing: 0;
+        color: #ededed;
+      }
+      .initial-boot-sub {
+        margin-top: 8px;
+        font-size: 13px;
+        font-weight: 400;
+        color: #85858b;
+      }
+      .initial-boot-spin {
+        width: 16px;
+        height: 16px;
+        margin-top: 20px;
+        border: 1.5px solid rgba(237, 237, 237, 0.14);
+        border-top-color: #ededed;
+        border-radius: 50%;
+        animation: astra-boot-spin 0.8s linear infinite;
+      }
+      @keyframes astra-boot-spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="initial-boot-loader">
+        <div class="initial-boot-mark">
+          <svg viewBox="0 0 40 40" width="28" height="28" fill="none">
+            <path d="M20 3.5 35 12v16L20 36.5 5 28V12L20 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="m12 25 8-13 8 13h-5l-3-5-3 5h-5Z" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="initial-boot-title">Astra Roblox</div>
+        <div class="initial-boot-sub">Запуск клиента</div>
+        <div class="initial-boot-spin"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
