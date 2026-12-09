@@ -1,0 +1,42 @@
+﻿# Dependencies and generated output
+node_modules/
+dist/
+release/
+coverage/
+*.log
+*.tmp
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local account data, sessions and caches
+astra-accounts.json
+astra-settings.json
+astra-outfits-*.json
+playtime-*.json
+recent-*.json
+last-servers.json
+vip-servers-*.json
+hidden-vip-servers-*.json
+home-snapshot-*.json
+outgoing-requests-*.json
+thumbnails-cache.json
+*.session
+*.sqlite
+*.sqlite3
+*.db
+Cache/
+blob_storage/
+
+# Editor / OS / backups
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.bak
